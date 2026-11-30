@@ -1,6 +1,5 @@
 {% set name = "mammos-units" %}
 {% set version = "0.3.3" %}
-{% set python_min = "3.11" %}
 
 package:
   name: {{ name|lower }}
